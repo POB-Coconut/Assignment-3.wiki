@@ -18,7 +18,7 @@ eslint configuring rules  eslint 환경설정
 
 ## Prettier
 
-```
+```js
 {
   "printWidth": 100, // 한줄에 글자 수
   "tabWidth": 2, // 탭 간격
@@ -39,7 +39,7 @@ eslint configuring rules  eslint 환경설정
 
 ## eslint
 
-```
+```json
 "rules": {
     "react-hooks/rules-of-hooks": "error",
     "no-debugger": 0,
